@@ -1,0 +1,26 @@
+﻿measure,paper,this_dataset
+persons listed,27788.0,27796.0
+persons sanctioned,10691.0,10658.0
+War & Art objects,1948.0,1948.0
+nodes with connections,7023.0,7033.0
+LCC nodes,3470.0,3444.0
+LCC edges,4745.0,4668.0
+FSB: connected individuals,257.0,257.0
+Central Bank: connected individuals,25.0,25.0
+mean degree centrality (LCC),0.0008,0.0008
+mean betweenness (LCC),0.002,0.002
+max betweenness (LCC),0.6787,0.6663
+second betweenness (LCC),0.2248,0.2213
+mean closeness (LCC),0.1307,0.1314
+max closeness (LCC),0.2301,0.2311
+mean eigenvector (LCC),0.0035,0.0035
+max eigenvector (LCC),0.7066,0.7065
+clustering coefficient (LCC),0.4821,0.1558
+"mean degree, art owners",7.6429,6.9375
+"mean degree, other persons",2.8073,2.8015
+"artworks registered, Vekselberg",272.0,272.0
+top-20 by degree: sanctioned,9.0,11.0
+top-20 by betweenness: sanctioned,17.0,18.0
+top-20 by closeness: sanctioned,17.0,17.0
+top-5 by eigenvector: sanctioned,5.0,5.0
+eigenvector ranks 6-258: share not sanctioned,0.854,0.8538

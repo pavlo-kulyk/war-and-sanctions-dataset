@@ -1,0 +1,21 @@
+﻿kind,id,name_en,sanctioned,n_connections,betweenness
+person,880,PUTIN Vladimir Vladimirovich,1,96,0.6663149519403633
+person,460,MISHUSTIN Mikhail Vladimirovich,1,33,0.22131553720623526
+person,185,MEDVEDEV Dmitry Anatolyevich,1,39,0.19731682089764702
+person,372,CHUYCHENKO Konstantin Anatolyevich,1,18,0.19722182352374387
+person,3087,EGOROV Daniil Vyacheslavovich,1,135,0.17491194439498012
+person,756,GUTSAN Alexander Vladimirovich,1,7,0.17320604789903865
+company,274,Federal Security Service (FSB),1,257,0.14427364687262623
+person,13,BORTNIKOV Aleksandr Vasilievich,1,9,0.14352870164911435
+person,2969,GOSTEV Arkady Alexandrovich,1,111,0.1357221610074454
+person,677,SOBYANIN Sergei Semyonovich,1,24,0.1133275366979331
+person,99,SILUANOV Anton Germanovich,1,6,0.11005366620992658
+person,4,MILLER / MILLIER Alexey Borisovich,1,9,0.10694840181374772
+person,3020,SHASKOLSKY Maxim Alekseevich,0,118,0.09979944543728862
+person,419,KHUSNULLIN Marat Shakirzyanovich,1,24,0.09445312127074416
+person,841,SAVELYEV Vitaly Gennadyevich,1,10,0.0929185825198805
+person,10334,SHAFIGULLIN Airat Radinovich,0,3,0.08824844320333979
+person,150,CHEMEZOV Sergey Viktorovich,1,24,0.08027571354788934
+person,849,KOLOKOLTSEV Vladimir Alexandrovich,1,36,0.07605794913864931
+person,30,SERYSHEV Anatoly Anatolyevich,1,2,0.06675596579675679
+person,860,BULAVIN Vladimir Ivanovich,1,19,0.06652762689727602

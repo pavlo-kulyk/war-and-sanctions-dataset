@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "WAR & SANCTIONS: persons, connections and artworks of the War & Sanctions and War & Art databases, 12 February 2024"
+authors:
+  - family-names: Kulyk
+    given-names: Pavlo
+version: "2026.11"
+date-released: "2026-11-30"
+license: CC-BY-4.0
+repository-code: "https://github.com/pavlo-kulyk/war-and-sanctions-dataset"
+keywords:
+  - sanctions
+  - Russia
+  - Ukraine
+  - war
+  - social network analysis
+  - art collectors
+  - cultural property
+abstract: >-
+  The data of two public databases as they stood on 12 February 2024: War & Sanctions (27,796 persons
+  and 11,834 legal entities sanctioned, or identified for sanctions, for supporting Russia's war against
+  Ukraine, with 13,326 typed connections between them) and War & Art (1,948 artworks and cultural objects
+  owned by sanctioned persons, with owners, acquisitions and sources). The state of that day, the date of
+  data collection in Leeson et al. (2024), was reconstructed from the last database dump and checked against
+  Wayback Machine captures of the portal. Contains no photographs, no personal identifiers or contact
+  details, and no records that were not public. Includes scripts that reproduce the network analysis of
+  Leeson et al. (2024).
+references:
+  - type: article
+    title: "War, art, and sanctions: social network analysis on the NACP's databases of sanctioned Russian individuals and art collectors"
+    authors:
+      - family-names: Leeson
+        given-names: Madison
+      - family-names: Giovanelli
+        given-names: Riccardo
+      - family-names: De Bernardin
+        given-names: Michela
+      - family-names: Traviglia
+        given-names: Arianna
+    journal: "International Journal of Digital Humanities"
+    volume: 6
+    start: 189
+    end: 215
+    year: 2024
+    doi: "10.1007/s42803-024-00089-y"

@@ -1,0 +1,31 @@
+{
+  "upload_type": "dataset",
+  "title": "WAR & SANCTIONS: persons, connections and artworks of the War & Sanctions and War & Art databases, 12 February 2024",
+  "creators": [
+    {
+      "name": "Kulyk, Pavlo",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "The data of two public databases as they stood on 12 February 2024: War & Sanctions (27,796 persons and 11,834 legal entities sanctioned, or identified for sanctions, for supporting Russia's war against Ukraine, with 13,326 typed connections between them) and War & Art (1,948 artworks and cultural objects owned by sanctioned persons, with owners, acquisitions and sources). The state of that day, the date of data collection in Leeson et al. (2024), was reconstructed from the last database dump and checked against Wayback Machine captures of the portal. Contains no photographs, no personal identifiers or contact details, and no records that were not public. Includes scripts that reproduce the network analysis of Leeson et al. (2024).",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "sanctions",
+    "Russia",
+    "Ukraine",
+    "war",
+    "social network analysis",
+    "art collectors",
+    "cultural property"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1007/s42803-024-00089-y",
+      "relation": "isSourceOf",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "language": "eng"
+}

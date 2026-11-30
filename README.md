@@ -3,7 +3,7 @@
 **What this is.** The data of two public databases, as they stood on 12 February 2024: *War & Sanctions* (persons and legal entities sanctioned, or identified for sanctions, for supporting Russia's war against Ukraine, with their connections) and *War & Art* (artworks and cultural objects owned by sanctioned persons). The data are given in the form the public portals and their API showed them. Both portals ran from 2022 and were taken offline in March 2024.
 
 **Author.** Pavlo Kulyk. The author designed the data model of the databases and the processes for collecting and updating the data. The databases were maintained as a voluntary initiative by a team of analysts led by the author while working at Ukraine's National Agency on Corruption Prevention (NACP).
-**Version.** v2026.11, 30 November 2026 · DOI: *to be added after the Zenodo release*
+**Version.** v2026.11, 30 November 2026 · DOI [10.5281/zenodo.24678571](https://doi.org/10.5281/zenodo.24678571) (resolves to the latest version)
 
 ## Why 12 February 2024
 
@@ -235,7 +235,9 @@ The export, the reconstruction of the state of 12 February 2024, the scripts in 
 
 ## How to cite
 
-Kulyk, P. (2026). *WAR & SANCTIONS: persons, connections and artworks of the War & Sanctions and War & Art databases, 12 February 2024* (v2026.11) [Data set]. Zenodo. DOI to be added.
+Kulyk, P. (2026). *WAR & SANCTIONS: persons, connections and artworks of the War & Sanctions and War & Art databases, 12 February 2024* (v2026.11) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24678571
+
+This DOI always resolves to the latest version. Each version also has a DOI of its own, listed below; cite that one if you need the exact files you used.
 
 If you reproduce or extend the network analysis, please also cite Leeson et al. (2024), above.
 
@@ -245,4 +247,4 @@ Machine-readable metadata is in `CITATION.cff`.
 
 | Version | Date | DOI | Changes |
 |---|---|---|---|
-| v2026.11 | 30 November 2026 | — | First public release. |
+| v2026.11 | 30 November 2026 | [10.5281/zenodo.24678572](https://doi.org/10.5281/zenodo.24678572) | First public release. |
